@@ -1,4 +1,4 @@
-# GrowEasy AI-Powered CSV Import Pipeline
+# GrowEasy AI-Powered CSV Import Pipeline 
 
 An AI-powered CRM CSV import pipeline that uploads customer data, validates and enriches it using Google's Gemini AI, and displays CRM-ready records.
 
